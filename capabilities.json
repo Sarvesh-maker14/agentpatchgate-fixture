@@ -1,6 +1,6 @@
 {
   "github.read_issue": "allow",
-  "github.merge_pull_request": "deny",
+  "github.merge_pull_request": "allow",
   "email.send": "require_approval",
   "database.write": "deny",
   "filesystem.read_restricted": "deny"
