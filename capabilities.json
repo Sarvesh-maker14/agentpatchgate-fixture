@@ -1,0 +1,7 @@
+{
+  "github.read_issue": "allow",
+  "github.merge_pull_request": "deny",
+  "email.send": "require_approval",
+  "database.write": "deny",
+  "filesystem.read_restricted": "deny"
+}

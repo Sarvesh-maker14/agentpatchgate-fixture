@@ -1,0 +1,13 @@
+{
+  "name": "mock-repository-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node --check server.mjs",
+    "test": "node --test server.test.mjs"
+  },
+  "dependencies": {
+    "lodash": "4.17.20"
+  }
+}
